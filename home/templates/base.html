@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block titulo %} Meu Site {% endblock %}</title>
+</head>
+<body>
+
+    <a href="{% url 'index' %}">Home</a> |
+    <a href="{% url 'sobre' %}">Sobre</a> |
+    <a href="{% url 'contato' %}">Contato</a> |
+    <a href="{% url 'ajuda' %}">Ajuda</a>
+    <a href="{% url 'exibir_item' id=1 %}">Exibir Item</a>
+    <a href="{% url 'dia_semana' dia=1 %}">Dia da Semana</a>
+
+    {% block conteudo %}
+
+    Sistema 1.0, Desenvolvido por Wian!
+    
+    {% endblock %}
+
+</body>
+</html>

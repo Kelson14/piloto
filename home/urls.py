@@ -1,12 +1,5 @@
-
-from django.contrib import admin
-from django.urls import path, include
-
-urlpatterns = [
-    path('admin/', admin.site.urls),
-    path('', include('home.urls')),
-]
 from django.urls import path
+from django.urls import path, include
 from . import views
 
 urlpatterns = [
@@ -14,4 +7,6 @@ urlpatterns = [
     path('sobre/', views.sobre, name='sobre'),
     path('contato/', views.contato, name='contato'),
     path('ajuda/', views.ajuda, name='ajuda'),
+    path('item/<int:id>/', views.exibir_item, name='exibir_item'),
+    path('dia_semana/<int:dia>/', views.dia_semana, name='dia_semana'),
 ]
